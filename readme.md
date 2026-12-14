@@ -3,7 +3,7 @@
 A full-stack **Portfolio Web Application** built with **Node.js, Express, React and Motion.dev**, featuring email notifications, and a modern UI.
 
 [Frontend Repo](https://github.com/rxfranky/talha-portfolio.)
-[Deployed Link](https://talha-portfolio.e.vercel.app/)
+[Deployed Link](https://talha-portfolio-gold-five.vercel.app/)
 
 ---
 
