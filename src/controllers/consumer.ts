@@ -19,10 +19,10 @@ export async function sendEmail(req: Request, res: Response) {
     try {
         await bervo.transactionalEmails.sendTransacEmail({
             sender: {
-                email,
+                email: process.env.BREVO_EMAIL_FROM,
                 name
             },
-            to: [{ email: process.env.BREVO_EMAIL!, name: process.env.BREVO_NAME }],
+            to: [{ email: process.env.BREVO_EMAIL_TO!, name: process.env.BREVO_NAME }],
             subject: 'Hello! Talha',
             htmlContent: `
 <!DOCTYPE html>
@@ -88,13 +88,13 @@ export async function sendEmail(req: Request, res: Response) {
                 </p>
 
                 <p style="margin: 0 0 12px; font-size: 15px;">
-                    <strong style="color: #0f172a;">Name:</strong>
-                    ${name}
+                    <strong style="color: #0f172a;">Name:</strong>&nbsp;${name}
                 </p>
-
+                <p style="margin: 0 0 12px; font-size: 15px;">
+                    <strong style="color: #0f172a;">Email:</strong>&nbsp;${email}
+                </p>
                 <p style="margin: 0; font-size: 15px;">
-                    <strong style="color: #0f172a;">Location:</strong>
-                    ${location}
+                    <strong style="color: #0f172a;">Location:</strong>&nbsp;${location}
                 </p>
             </div>
 
